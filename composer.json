@@ -1,5 +1,5 @@
 {
-    "name": "qasimha/php-sdk",
+    "name": "qasimha/sdk",
     "description": "Server SDK for the Qasimha merchant API: checkout sessions, orders, payment links, settlements and webhook verification.",
     "type": "library",
     "license": "MIT",

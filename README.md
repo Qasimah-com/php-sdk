@@ -45,7 +45,7 @@ integration type: [integration-requirements.md](../../docs/integration-requireme
 
 ## Install
 
-Version 0.1.0 is not yet on Packagist, so `composer require qasimha/php-sdk` does not work yet.
+Version 0.1.0 is not yet on Packagist, so `composer require qasimha/sdk` does not work yet.
 Install it from your copy of this repository with a Composer
 [path repository](https://getcomposer.org/doc/05-repositories.md#path). Add this to your
 project's `composer.json` (the `url` is the `sdks/php` folder of your copy, absolute or relative to
@@ -58,7 +58,7 @@ your project):
             "type": "path",
             "url": "/path/to/repo/sdks/php",
             "options": {
-                "versions": { "qasimha/php-sdk": "0.1.0" },
+                "versions": { "qasimha/sdk": "0.1.0" },
                 "symlink": false
             }
         }
@@ -69,7 +69,7 @@ your project):
 then:
 
 ```bash
-composer require qasimha/php-sdk:^0.1
+composer require qasimha/sdk:^0.1
 ```
 
 `versions` gives the package its release number, so the same `^0.1` constraint keeps working once
@@ -79,7 +79,7 @@ your copy, so a deployment that ships `vendor/` does not depend on where the rep
 Once the package is published, remove the `repositories` entry and run:
 
 ```bash
-composer require qasimha/php-sdk
+composer require qasimha/sdk
 ```
 
 The package depends only on the PSR HTTP interfaces (`psr/http-client`, `psr/http-factory`,
